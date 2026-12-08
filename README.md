@@ -1,5 +1,8 @@
 # Dual-View Time-Series-Imaging-Driven Anomaly Detection for Industrial Control Systems
-This repository provides a PyTorch implementation of 2DTSAD.
+This repository provides a PyTorch implementation of 2DTSAD.([paper](https://ieeexplore.ieee.org/abstract/document/11719727)).
+
+## Framework
+<img src="https://github.com/infogroup502/TFSAD/blob/main/img/model.png" width="850px">
 
 ## Requirements
 The recommended requirements for 2DTSAD are specified as follows:
@@ -30,4 +33,20 @@ The datasets can be obtained and put into datasets/ folder in the following way:
 3. To train and evaluate 2DTSAD on a dataset, run the following command:
 ```bash
 python main.py 
+```
+
+## BibTex Citation
+```bash
+@ARTICLE{11719727,
+  author={Chen, Lei and Xu, Yepeng and Lu, Ming and Wang, Yalin and Zou, Ying and Peng, Jiaao},
+  journal={IEEE Transactions on Automation Science and Engineering}, 
+  title={Dual-View Time-Series-Imaging-Driven Anomaly Detection for Industrial Control Systems}, 
+  year={2026},
+  volume={23},
+  number={},
+  pages={17873-17891},
+  keywords={Timing;Modeling;Anomaly detection;Context;Learning (artificial intelligence);Integrated circuits;Kernel;Signal detection;Convolution;Distance measurement;Time-series anomaly detection;time-series imaging;dual-view coupled design;local–global pattern discrepancy;industrial control systems (ICS)},
+  doi={10.1109/TASE.2026.3739962}}
+
+}
 ```
