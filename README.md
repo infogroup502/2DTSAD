@@ -2,7 +2,7 @@
 This repository provides a PyTorch implementation of 2DTSAD.([paper](https://ieeexplore.ieee.org/abstract/document/11719727)).
 
 ## Framework
-<img src="https://github.com/infogroup502/TFSAD/blob/main/img/model.png" width="850px">
+<img src="https://github.com/infogroup502/2DTSAD/blob/main/img/model.png" width="850px">
 
 ## Requirements
 The recommended requirements for 2DTSAD are specified as follows:
